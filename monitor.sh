@@ -142,18 +142,9 @@ cd "$BACKUP_DIR"
 ls -t report_*.html 2>/dev/null | tail -n +11 | xargs -r rm
 cd - > /dev/null
 
-# 7. GUARDAR EN GIT
-echo "Guardando en Git..."
-
-# Solo intentamos si Git está disponible
-if command -v git &> /dev/null && [ -d ".git" ]; then
-    # Agregar reporte actual
-    git add "$HTML_FILE" 2>/dev/null
-    
-    # Hacer commit
-    git commit -m "Reporte: $(date)" --quiet 2>/dev/null
-    
-    echo "✅ Cambios guardados en Git"
-else
-    echo "⚠️  Git no disponible o no es un repositorio"
-fi
+# GitHub
+cd /home/nico/monitor_server
+git add .
+git commit -m "Reporte"
+git push
+echo "Listo"
