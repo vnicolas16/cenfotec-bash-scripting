@@ -1,0 +1,14 @@
+# Logs
+*.log
+/tmp/
+
+# Backup de reportes (los manejamos aparte)
+backups/
+
+# Archivos temporales
+*.tmp
+*.temp
+
+# No subir el directorio de reports completo (solo el actual)
+reports/
+!reports/*.html
