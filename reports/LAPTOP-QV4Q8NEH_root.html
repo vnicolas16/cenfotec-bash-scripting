@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Reporte de Servidor - LAPTOP-QV4Q8NEH</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        h1 { color: #333; }
+        .section { margin-bottom: 30px; }
+        table { border-collapse: collapse; width: 100%; }
+        th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+        th { background-color: #f2f2f2; }
+        .alert { color: red; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h1>📊 Reporte de Servidor - LAPTOP-QV4Q8NEH</h1>
+    <p><strong>Fecha:</strong> Thu Feb  5 20:25:03 CST 2026</p>
+    <p><strong>Usuario:</strong> root</p>
+
+    <div class="section">
+        <h2>🖥️ Estado del Sistema</h2>
+        <table>
+            <tr><th>Métrica</th><th>Valor</th></tr>
+            <tr><td>Hostname</td><td>LAPTOP-QV4Q8NEH</td></tr>
+            <tr><td>Uptime</td><td>up 17 hours, 43 minutes</td></tr>
+            <tr><td>Uso de CPU</td><td>3.8%</td></tr>
+            <tr><td>Uso de Memoria</td><td>18.01%</td></tr>
+            <tr><td>Uso de Disco (/)</td><td>2%</td></tr>
+        </table>
+    </div>
+
+    <div class="section">
+        <h2>📁 Top 10 Archivos Más Grandes en /var</h2>
+        <table>
+            <tr><th>Ruta</th><th>Tamaño</th></tr>
+            <tr><td>/var/lib/snapd/snaps/code_220.snap</td><td>333M</td></tr>
+            <tr><td>/var/lib/snapd/snaps/code_211.snap</td><td>331M</td></tr>
+            <tr><td>/var/lib/snapd/cache/5d972cdddcbd808f6c22f38bd0585939091c130ec0accb731ba03f26ac08f44f376e78c3c91a764f1d4f91a60a88aa1d</td><td>317M</td></tr>
+            <tr><td>/var/lib/docker/volumes/nextcloud_data/_data/custom_apps/richdocumentscode/collabora/Collabora_Online.AppImage</td><td>267M</td></tr>
+            <tr><td>/var/lib/snapd/seed/snaps/ubuntu-desktop-installer_967.snap</td><td>151M</td></tr>
+            <tr><td>/var/lib/snapd/snaps/ubuntu-desktop-installer_1286.snap</td><td>132M</td></tr>
+            <tr><td>/var/lib/snapd/snaps/ubuntu-desktop-installer_1284.snap</td><td>131M</td></tr>
+            <tr><td>/var/lib/docker/volumes/mariadb_data/_data/ib_logfile0</td><td>96M</td></tr>
+            <tr><td>/var/lib/snapd/snaps/gtk-common-themes_1535.snap</td><td>92M</td></tr>
+            <tr><td>/var/lib/docker/overlay2/93b28b97a653c4216c90ab718df340acf613bcfe32c195a112046508e2953e37/diff/usr/share/jenkins/jenkins.war</td><td>92M</td></tr>
+        </table>
+    </div>
+
+    <div class="section">
+        <h2>⚙️ Top 10 Procesos por CPU</h2>
+        <table>
+            <tr><th>Usuario</th><th>PID</th><th>%CPU</th><th>Comando</th></tr>
+            <tr><td>root</td><td>344178</td><td>6.8%</td><td>/root/.vscode-server/bin/c9d77990917f3102ada88be140d28b038d1dd7c7/node</td></tr>
+            <tr><td>root</td><td>344109</td><td>0.9%</td><td>/root/.vscode-server/bin/c9d77990917f3102ada88be140d28b038d1dd7c7/node</td></tr>
+            <tr><td>root</td><td>1</td><td>0.7%</td><td>/lib/systemd/systemd</td></tr>
+            <tr><td>root</td><td>753</td><td>0.4%</td><td>python3</td></tr>
+            <tr><td>root</td><td>344464</td><td>0.3%</td><td>/root/.vscode-server/bin/c9d77990917f3102ada88be140d28b038d1dd7c7/node</td></tr>
+            <tr><td>root</td><td>234</td><td>0.1%</td><td>/usr/lib/snapd/snapd</td></tr>
+            <tr><td>root</td><td>277</td><td>0.1%</td><td>/usr/bin/containerd</td></tr>
+            <tr><td>root</td><td>316</td><td>0.1%</td><td>/usr/bin/dockerd</td></tr>
+            <tr><td>root</td><td>344122</td><td>0.1%</td><td>/root/.vscode-server/bin/c9d77990917f3102ada88be140d28b038d1dd7c7/node</td></tr>
+            <tr><td>root</td><td>344170</td><td>0.1%</td><td>/root/.vscode-server/bin/c9d77990917f3102ada88be140d28b038d1dd7c7/node</td></tr>
+        </table>
+    </div>
+
+    <hr>
+    <p><em>Reporte generado automáticamente por monitor.sh</em></p>
+</body>
+</html>
