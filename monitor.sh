@@ -154,12 +154,7 @@ echo "Listo"
 echo ""
 echo "=== CRON ==="
 
-# Verificar si ya está en crontab
-SCRIPT_PATH="$(pwd)/monitor.sh"
-if crontab -l 2>/dev/null | grep -q "$SCRIPT_PATH"; then
-    echo "✅ Ya está configurado en cron"
-else
-    echo "⚠️  No está en cron"
-    echo "Para agregar: crontab -e"
-    echo "Agregar línea: 0 */2 * * * $SCRIPT_PATH"
-fi
+# Agregar automáticamente a cron
+(crontab -l 2>/dev/null; echo "0 */2 * * * $(pwd)/monitor.sh") | crontab -
+
+echo "✅ CRON configurado: cada 2 horas"
